@@ -1,0 +1,253 @@
+/* ========== GLOBAL RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    background: linear-gradient(145deg, #fef9e8 0%, #fff5e6 100%);
+    min-height: 100vh;
+    color: #2c3e2f;
+    line-height: 1.5;
+}
+
+/* ========== TYPOGRAPHY ========== */
+h1, h2, h3 {
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+h1 {
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #d35400, #e67e22);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #2c3e2f;
+    border-left: 5px solid #f39c12;
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* ========== CONTAINERS ========== */
+.container {
+    max-width: 1280px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(2px);
+    border-radius: 48px;
+    box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.25);
+    transition: all 0.2s;
+}
+
+/* ========== NAVIGATION ========== */
+nav {
+    background: #2c3e2f;
+    padding: 1rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.8rem;
+    align-items: center;
+    justify-content: flex-start;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-bottom: 3px solid #f39c12;
+}
+
+nav a {
+    color: #fdf0d5;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid transparent;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #f39c12;
+    border-bottom-color: #f39c12;
+}
+
+/* ========== FORMS ========== */
+input, textarea, select, button {
+    width: 100%;
+    padding: 0.9rem 1.2rem;
+    margin: 0.6rem 0 1rem;
+    border: 2px solid #e2e0d4;
+    border-radius: 40px;
+    font-size: 1rem;
+    background: white;
+    transition: all 0.2s;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #f39c12;
+    box-shadow: 0 0 0 3px rgba(243, 156, 18, 0.2);
+}
+
+button {
+    background: #f39c12;
+    color: white;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #e67e22;
+    transform: scale(1.01);
+    box-shadow: 0 8px 20px rgba(243, 156, 18, 0.3);
+}
+
+/* ========== FOOD CARDS (GRID) ========== */
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 32px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    border: 1px solid #fcead3;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.2);
+    border-color: #f39c12;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    margin: 1.2rem 1.2rem 0.5rem;
+    color: #d35400;
+}
+
+.card p {
+    margin: 0 1.2rem 0.8rem;
+    color: #5a6e5a;
+}
+
+.price {
+    font-weight: 800;
+    font-size: 1.4rem;
+    color: #f39c12;
+    margin: 0.5rem 1.2rem;
+}
+
+.card button {
+    width: calc(100% - 2.4rem);
+    margin: 0.5rem 1.2rem 1.2rem;
+    background: #f39c12;
+    border-radius: 40px;
+    padding: 0.7rem;
+}
+
+.card button:hover {
+    background: #e67e22;
+}
+
+/* ========== TABLES (admin, orders) ========== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin: 1.5rem 0;
+}
+
+th, td {
+    padding: 1rem 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid #f0ede5;
+}
+
+th {
+    background: #fef3e2;
+    font-weight: 600;
+    color: #b45f06;
+}
+
+tr:hover {
+    background: #fffaf2;
+}
+
+/* ========== ALERTS / MESSAGES ========== */
+.error, .success {
+    padding: 1rem;
+    border-radius: 60px;
+    margin: 1rem 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+.error {
+    background: #ffe6e3;
+    color: #c0392b;
+    border-left: 6px solid #c0392b;
+}
+
+.success {
+    background: #e0f2e3;
+    color: #2e7d32;
+    border-left: 6px solid #2e7d32;
+}
+
+/* ========== BUTTON ADD (admin) ========== */
+.btn-add {
+    display: inline-block;
+    background: #2e7d32;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 60px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    transition: 0.2s;
+}
+
+.btn-add:hover {
+    background: #1b5e20;
+    transform: scale(1.02);
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .container {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.7rem;
+    }
+    th, td {
+        padding: 0.6rem;
+        font-size: 0.85rem;
+    }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.4rem; }
+}
+
+@media (max-width: 480px) {
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+}

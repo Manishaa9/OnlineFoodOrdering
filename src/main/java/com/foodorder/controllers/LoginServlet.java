@@ -35,6 +35,8 @@ public class LoginServlet extends HttpServlet {
             req.getRequestDispatcher("/WEB-INF/pages/login.jsp").forward(req, resp);
             return;
         }
+        
+        
 
         try (Connection con = DBConfig.getConnection()) {
             String sql = "SELECT id, full_name, email, role FROM users WHERE email = ? AND password = ?";
@@ -69,3 +71,4 @@ public class LoginServlet extends HttpServlet {
         }
     }
 }
+

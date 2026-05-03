@@ -1,4 +1,5 @@
 /build/ 
-/bin/ 
-*.class 
+/target/ 
+.classpath 
+.project 
 .settings/ 
